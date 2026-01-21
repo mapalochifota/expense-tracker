@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Splitter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Expense Splitter</h1>
+
+    <label>Total Amount</label>
+    <input type="number" id="amount" placeholder="Enter amount" min="0">
+
+    <label>Number of People</label>
+    <input type="number" id="people" placeholder="Enter people" min="1">
+
+    <label>Base Currency</label>
+    <select id="baseCurrency">
+        <option value="USD">USD – Dollar</option>
+        <option value="EUR">EUR – Euro</option>
+        <option value="GBP">GBP – Pound</option>
+        <option value="ZMW">ZMW – Kwacha</option>
+    </select>
+
+    <label>Convert To</label>
+    <select id="targetCurrency">
+        <option value="USD">USD – Dollar</option>
+        <option value="EUR">EUR – Euro</option>
+        <option value="GBP">GBP – Pound</option>
+        <option value="ZMW">ZMW – Kwacha</option>
+    </select>
+
+    <button id="calculateBtn">Split Expense</button>
+
+    <p id="loading"></p>
+    <p id="result"></p>
+    <p id="error"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
